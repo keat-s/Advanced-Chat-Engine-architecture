@@ -1,0 +1,10 @@
+# Build output
+/api
+/archiver
+*.test
+
+# Local cold-storage archive (object-store stand-in)
+/cold-archive/
+
+# Local env overrides
+.env
